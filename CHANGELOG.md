@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.11.0](https://github.com/studioraz/magento2-base/compare/1.10.0...1.11.0) (2026-12-04)
+
+
+### Features
+
+* shared payment method header for the admin configuration ([#7](https://github.com/studioraz/magento2-base/issues/7)) ([d2f2bb2](https://github.com/studioraz/magento2-base/commit/d2f2bb27999ae04c8603ceeff07d5caec3407300))
+
 ## [1.10.0](https://github.com/studioraz/magento2-base/compare/1.9.0...1.10.0) (2026-11-12)
 
 
