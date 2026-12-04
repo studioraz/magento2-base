@@ -1,0 +1,57 @@
+/*
+ * Copyright © 2026 Studio Raz. All rights reserved.
+ * See LICENCE file for license details.
+ *
+ * Payment method group header (@see \SR\Base\Block\Adminhtml\System\Config\Fieldset\Payment).
+ * The logo is set by each payment module on its own fieldset_css class:
+ *   .{code}-section .config-heading .heading { background: url(...) no-repeat 0 50% / <width> auto; padding-left: ...; }
+ */
+.sr-payment-section > .entry-edit-head > .config-heading {
+    cursor: pointer;
+}
+.sr-payment-section .config-heading .heading {
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: 0 50%;
+    display: flex;
+    min-height: 4rem;
+}
+.sr-payment-section .button-container {
+    float: right;
+    margin: 1rem 0 0 !important;
+}
+.sr-payment-section > .entry-edit-head > a::before {
+    left: auto !important;
+    right: 1.3rem !important;
+}
+.sr-payment-section .sr-payment-status {
+    border-radius: 1rem;
+    display: inline-block;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.8rem;
+    padding: 0 1rem;
+}
+.sr-payment-section .sr-payment-status::before {
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: .8rem;
+    margin-right: .5rem;
+    vertical-align: middle;
+    width: .8rem;
+}
+.sr-payment-section .sr-payment-status-enabled {
+    background: #e5f7e1;
+    color: #185b00;
+}
+.sr-payment-section .sr-payment-status-enabled::before {
+    background: #79a22e;
+}
+.sr-payment-section .sr-payment-status-disabled {
+    background: #f1f1f1;
+    color: #514943;
+}
+.sr-payment-section .sr-payment-status-disabled::before {
+    background: #adadad;
+}
