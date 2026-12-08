@@ -148,7 +148,9 @@ class PaymentTest extends TestCase
     private function invoke(string $method)
     {
         $reflection = new \ReflectionMethod($this->block, $method);
-        $reflection->setAccessible(true);
+        if (PHP_VERSION_ID < 80100) {
+            $reflection->setAccessible(true);
+        }
 
         return $reflection->invoke($this->block, $this->element);
     }

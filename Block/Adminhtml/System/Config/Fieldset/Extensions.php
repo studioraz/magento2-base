@@ -49,9 +49,8 @@ class Extensions extends Fieldset
     protected function _getChildrenElementsHtml(AbstractElement $element)
     {
         /** @var Template $list */
-        $list = $this->getLayout()->createBlock(Template::class);
-        $list->setTemplate(self::TEMPLATE)
-            ->setData('extension_list', $this->extensionList);
+        $list = $this->getLayout()->createBlock(Template::class, '', ['data' => ['template' => self::TEMPLATE]]);
+        $list->setData('extension_list', $this->extensionList);
 
         return '<tr><td colspan="5">' . $list->toHtml() . '</td></tr>';
     }
