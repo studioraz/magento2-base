@@ -30,17 +30,17 @@ class AbstractBlockAfterGetJsLayoutPlugin
 
     /**
      * @param AbstractBlock $subject
-     * @param string        $jsLayout
+     * @param string|array  $jsLayout
      * @return string
      */
     public function afterGetJsLayout(AbstractBlock $subject, $jsLayout): string
     {
-        if (!$jsLayout) {
+        if (!is_array($jsLayout) && !$jsLayout) {
             return $jsLayout;
         }
         Profiler::start(__METHOD__);
 
-        $_jsLayout = json_decode($jsLayout, true);
+        $_jsLayout = is_string($jsLayout) ? json_decode($jsLayout, true) : $jsLayout;
 
         $this->jsLayoutProcessor->process($_jsLayout);
 
